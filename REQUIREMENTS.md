@@ -32,7 +32,7 @@ Won't this time:
 - How much coffee is drunk in each country: the only free figures contradict themselves (section 2.3).
 - Production of Arabica and Robusta apart: no free source was found that gives it for every country.
 - A list of what was read lately: Bookmarks serve that.
-- Links to InkFromage, Chronarium or InkEpoch: none of them has to be there.
+- Links to Chronarium, InkEpoch or InkFromage: none of them has to be there.
 
 Out of scope (decided, not deferred):
 
