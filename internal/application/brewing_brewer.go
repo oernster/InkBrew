@@ -10,11 +10,11 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/moments"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // BrewerPage is a brewer, a tool or instant coffee (FR-043). Said is what is told of it, sentence by

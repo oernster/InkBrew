@@ -7,11 +7,11 @@ import (
 	"testing"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/told"
 
 	. "inkbrew/internal/application"
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // row is the value of a row by its name, empty where there is none.

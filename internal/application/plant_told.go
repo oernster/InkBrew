@@ -10,12 +10,12 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/gallery"
 	"remarkablepro-common/domain/text"
+	"remarkablepro-common/domain/told"
 
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/moments"
 	"inkbrew/internal/domain/subjects"
-	"inkbrew/internal/domain/told"
 )
 
 // PlantWords are whole sentences of a source, under a Label where they would not say on their own what

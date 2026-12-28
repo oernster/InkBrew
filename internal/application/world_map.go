@@ -10,6 +10,7 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/geography"
+	"remarkablepro-common/domain/harvests"
 
 	"inkbrew/internal/domain/growers"
 )
@@ -115,7 +116,7 @@ func (d *Desk) TheWorld(room MapRoom) WorldPage {
 }
 
 // worded is the figure of a year with its unit; not known where there is none (FR-005).
-func worded(of growers.Series, year int) string {
+func worded(of harvests.Series, year int) string {
 	f, known := of.In(year)
 	if !known {
 		return NotKnown

@@ -6,6 +6,7 @@ import (
 	"strings"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/harvests"
 
 	"inkbrew/internal/domain/growers"
 )
@@ -49,7 +50,7 @@ type Bars struct {
 // kept is a kind of a country's figures.
 type kept struct {
 	Kind
-	of growers.Series
+	of harvests.Series
 }
 
 func harvestOf(c *growers.Country) kept { return kept{Harvested, c.Harvest} }
@@ -75,7 +76,7 @@ func (d *Desk) bars(k kept) Bars {
 	b := Bars{Kind: k.Kind, Title: kinds[k.Kind].title, Unit: kinds[k.Kind].unit, Every: len(k.of.Years) > 0}
 	most := 0.0
 	for i, year := range k.of.Years {
-		official := growers.Flag(k.of.Flags[i]) == growers.Official
+		official := harvests.Flag(k.of.Flags[i]) == harvests.Official
 		b.Years = append(b.Years, Bar{Year: year, Value: k.of.Values[i], Official: official})
 		b.Every, most = b.Every && official, max(most, k.of.Values[i])
 	}
@@ -87,7 +88,7 @@ func (d *Desk) bars(k kept) Bars {
 		if k.of.Years[n-1] < last {
 			b.Newest = newest
 		}
-		b.Short = strings.TrimSuffix(newest, ", "+growers.Flag(k.of.Flags[n-1]).Said())
+		b.Short = strings.TrimSuffix(newest, ", "+harvests.Flag(k.of.Flags[n-1]).Said())
 	}
 	return b
 }

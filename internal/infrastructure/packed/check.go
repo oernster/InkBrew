@@ -7,10 +7,11 @@ import (
 
 	"remarkablepro-common/domain/cutaway"
 	"remarkablepro-common/domain/dates"
+	"remarkablepro-common/domain/gallery"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/domain/customs"
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/growers"
 	"inkbrew/internal/domain/mechanisms"
@@ -19,7 +20,6 @@ import (
 	"inkbrew/internal/domain/species"
 	"inkbrew/internal/domain/subjects"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // Pages are the pages that a record may lead to by "page/" and a name.

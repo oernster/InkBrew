@@ -4,10 +4,10 @@ import (
 	"slices"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // BrewingView is a page of this subject. What is kept has its number, so a new one goes at the end.

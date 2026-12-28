@@ -8,11 +8,11 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cutaway"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/mechanisms"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // ourDrawings credits what the app draws itself.

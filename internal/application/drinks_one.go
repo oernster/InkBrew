@@ -6,10 +6,10 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
+	"remarkablepro-common/domain/gallery"
+	"remarkablepro-common/domain/told"
 
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // DrinkPage is the page of one drink (FR-052). Told are its words, sentence by sentence, Beside those its

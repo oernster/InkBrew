@@ -8,10 +8,10 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/moments"
 	"inkbrew/internal/domain/people"
-	"inkbrew/internal/domain/told"
 )
 
 // espresso are the people whose machines followed one another. No one of them is called the inventor:

@@ -7,11 +7,11 @@ import (
 	"testing"
 
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/told"
 
 	. "inkbrew/internal/application"
 	"inkbrew/internal/domain/species"
 	"inkbrew/internal/domain/subjects"
-	"inkbrew/internal/domain/told"
 )
 
 // said are some rows in a line.

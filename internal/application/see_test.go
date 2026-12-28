@@ -6,11 +6,11 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/geography"
+	"remarkablepro-common/domain/told"
 
 	. "inkbrew/internal/application"
 	"inkbrew/internal/domain/laboratory"
 	"inkbrew/internal/domain/moments"
-	"inkbrew/internal/domain/told"
 )
 
 // FR-009, FR-021, FR-025, FR-039, FR-042, FR-053, FR-070: each thing has its page, which stands in its own

@@ -6,6 +6,7 @@ import (
 	"strconv"
 
 	"remarkablepro-common/application/atlas"
+	"remarkablepro-common/domain/harvests"
 	"remarkablepro-common/domain/letters"
 
 	"inkbrew/internal/domain/growers"
@@ -34,12 +35,12 @@ type CountriesPage struct {
 }
 
 // cell is the figure of a year in a table.
-func cell(of growers.Series, year int) Cell {
+func cell(of harvests.Series, year int) Cell {
 	f, known := of.In(year)
 	switch {
 	case !known:
 		return Cell{Value: NotKnown}
-	case f.Flag == growers.Official:
+	case f.Flag == harvests.Official:
 		return Cell{Value: amount(f.Value)}
 	}
 	return Cell{Value: amount(f.Value), Flag: f.Flag.Said()}
@@ -49,8 +50,8 @@ func cell(of growers.Series, year int) Cell {
 // such figure comes after all that have one.
 func (d *Desk) sorted(by CountrySort, year int) func(a, b *growers.Country) int {
 	byName := func(a, b *growers.Country) int { return cmp.Compare(letters.Fold(a.Name), letters.Fold(b.Name)) }
-	of := map[CountrySort]func(*growers.Country) growers.Series{
-		ByHarvest: func(c *growers.Country) growers.Series { return c.Harvest }, ByArea: func(c *growers.Country) growers.Series { return c.Area }, ByYield: func(c *growers.Country) growers.Series { return c.Yield },
+	of := map[CountrySort]func(*growers.Country) harvests.Series{
+		ByHarvest: func(c *growers.Country) harvests.Series { return c.Harvest }, ByArea: func(c *growers.Country) harvests.Series { return c.Area }, ByYield: func(c *growers.Country) harvests.Series { return c.Yield },
 	}[by]
 	if of == nil {
 		return byName

@@ -3,10 +3,11 @@ package application
 import (
 	"slices"
 
+	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/told"
+
 	"inkbrew/internal/domain/subjects"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
-	"remarkablepro-common/domain/cited"
 )
 
 // Passage is some words under a label, which is empty where they say alone what they are of.

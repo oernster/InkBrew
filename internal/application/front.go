@@ -11,12 +11,12 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/geography"
+	"remarkablepro-common/domain/molecules"
+	"remarkablepro-common/domain/told"
 
-	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/subjects"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // FrontPage is what the front page shows: the coffee of the day and what the drawings on its tiles
@@ -29,8 +29,8 @@ type FrontPage struct {
 	// Grown is the map of the countries that harvested any in the last year known: each of them
 	// counts 1.
 	Grown    WorldTile
-	Molecule *caffeine.Molecule // nil for none
-	Years    []int              // those of every moment
+	Molecule *molecules.Molecule // nil for none
+	Years    []int               // those of every moment
 	Foot     string
 }
 

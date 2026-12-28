@@ -25,7 +25,6 @@ are the `LAYOUT` and `PORTRAIT` mock-ups at the root, one for each layout.
 
 ```
 internal/domain/
-  told                      what several of the lists share: an aside, a fact, a lead to another page
   growers                   the countries with their harvests, areas, yields and exports; the growing places; the
                             protected names
   species, subjects         the species of Coffea; everything told in words: varieties, parts, steps, principles, beliefs
@@ -35,8 +34,9 @@ internal/domain/
   mechanisms                the surfaces, the lines and the names of every stage; the patterns they are drawn in
   caffeine                  the studies, their values, the espresso caught in fractions, the molecule, what is missing
   moments, people, customs  the past by part of the world and by sort; the lives; the customs by country
-  gallery                   the photographs
   laboratory                every formula, with the limits of each setting
+                            (asides, facts, the photographs, a harvest's figures and a molecule's atoms are the
+                            shared module's domain/told, gallery, harvests and molecules)
 internal/application        what the app does: Desk (the page of each subject and every word
                             it shows) over the shared desk; files for each subject
 internal/infrastructure/

@@ -7,10 +7,10 @@ import (
 	"testing"
 
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/gallery"
 	"remarkablepro-common/domain/letters"
 
 	. "inkbrew/internal/application"
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/species"
 	"inkbrew/internal/domain/subjects"
 )

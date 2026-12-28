@@ -9,9 +9,9 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/gallery"
 	"remarkablepro-common/domain/text"
 
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/laboratory"
 	"inkbrew/internal/domain/subjects"

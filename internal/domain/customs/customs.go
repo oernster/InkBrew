@@ -6,8 +6,7 @@ import (
 
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/keyed"
-
-	"inkbrew/internal/domain/told"
+	"remarkablepro-common/domain/told"
 )
 
 // Custom is one of them. Native is its own name; What says what it is in a line and Where whose it is.

@@ -6,11 +6,13 @@ import (
 	"testing"
 
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/gallery"
+	"remarkablepro-common/domain/molecules"
+	"remarkablepro-common/domain/told"
 	"remarkablepro-common/infrastructure/sources"
 
 	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/domain/customs"
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/growers"
 	"inkbrew/internal/domain/mechanisms"
 	"inkbrew/internal/domain/moments"
@@ -18,7 +20,6 @@ import (
 	"inkbrew/internal/domain/species"
 	"inkbrew/internal/domain/subjects"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 	"inkbrew/internal/infrastructure/packed"
 )
 
@@ -55,7 +56,7 @@ func built() (all packed.All, every int) {
 			[]things.Recipe{{ID: "r", Words: next().Sentences, From: wiki}}, []things.Printed{{ID: "p", Words: next().Sentences, From: wiki}}),
 		Mechanisms: mechanisms.New([]mechanisms.Mechanism{{ID: "moka", Stages: []mechanisms.Stage{{Words: some()}, {}}}}, nil, nil, nil, nil),
 		Caffeine: caffeine.New([]caffeine.Study{{ID: "s", Name: "Loud, 2020", Title: "On coffee", Address: "https://doi.org/10.1/s", Licence: "CC BY 4.0"}}, nil, nil, nil,
-			[]caffeine.Molecule{{ID: "c", From: source("Amolecule")}}, nil),
+			[]molecules.Molecule{{ID: "c", From: source("Amolecule")}}, nil),
 		Moments: moments.New([]moments.Moment{{ID: "first", Words: some(), Also: aside(), Patent: &moments.Patent{Number: "US2", Address: "https://example.com/2"}}}),
 		People:  people.New([]people.Person{{ID: "loud", Words: some(), Also: aside(), LifeFrom: source("Alife")}}),
 		Customs: customs.New([]customs.Custom{{ID: "home", Words: some(), Also: aside()}}),

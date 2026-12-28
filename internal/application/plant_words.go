@@ -5,9 +5,9 @@ import (
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/countries"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/subjects"
-	"inkbrew/internal/domain/told"
 )
 
 // What the pages about the plant say of their sources.

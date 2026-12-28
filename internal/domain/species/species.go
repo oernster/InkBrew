@@ -4,8 +4,7 @@ package species
 import (
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/keyed"
-
-	"inkbrew/internal/domain/told"
+	"remarkablepro-common/domain/told"
 )
 
 // Area is a part of the world a species grows in, as Kew names it. Country is the ID of the one it

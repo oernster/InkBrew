@@ -4,16 +4,16 @@ import (
 	"image"
 	"math"
 
+	"remarkablepro-common/domain/molecules"
 	"remarkablepro-common/ui/atlas"
 	"remarkablepro-common/ui/canvas"
 
-	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/ui/theme"
 )
 
 // moleculeTile shows how a molecule is joined together, its hydrogens left out. A sign stands in a
 // disc of its colour, else on white where the discs would be too small.
-func (s *sheet) moleculeTile(r image.Rectangle, of *caffeine.Molecule) {
+func (s *sheet) moleculeTile(r image.Rectangle, of *molecules.Molecule) {
 	const (
 		hydrogen, carbon   = "H", "C"
 		aside, over        = 50, 24
@@ -21,7 +21,7 @@ func (s *sheet) moleculeTile(r image.Rectangle, of *caffeine.Molecule) {
 		single, twice, gap = 5, 16, 6
 		bare, edge, signY  = 17, 3, 11
 	)
-	var heavy []caffeine.Atom
+	var heavy []molecules.Atom
 	low, high := [2]float64{math.Inf(1), math.Inf(1)}, [2]float64{math.Inf(-1), math.Inf(-1)}
 	for _, a := range of.Atoms {
 		if a.Sign != hydrogen {
@@ -30,7 +30,7 @@ func (s *sheet) moleculeTile(r image.Rectangle, of *caffeine.Molecule) {
 		}
 	}
 	k := math.Min(float64(r.Dx()-aside)/(high[0]-low[0]), float64(r.Dy()-over)/(high[1]-low[1]))
-	at := func(a caffeine.Atom) (x, y float64) {
+	at := func(a molecules.Atom) (x, y float64) {
 		return float64(r.Min.X+r.Max.X)/2 + (a.X-(low[0]+high[0])/2)*k, float64(r.Min.Y+r.Max.Y)/2 - (a.Y-(low[1]+high[1])/2)*k
 	}
 	for _, b := range of.Bonds {

@@ -5,12 +5,13 @@ import (
 	"strings"
 	"testing"
 
+	"remarkablepro-common/domain/told"
+
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/growers"
 	"inkbrew/internal/domain/moments"
 	"inkbrew/internal/domain/subjects"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // bare are the things of which no photograph is held and nothing is drawn: their pages have no place

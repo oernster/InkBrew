@@ -5,10 +5,9 @@ package caffeine
 import (
 	"slices"
 
-	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/keyed"
-
-	"inkbrew/internal/domain/told"
+	"remarkablepro-common/domain/molecules"
+	"remarkablepro-common/domain/told"
 )
 
 // Study is a paper or a food table. What is what it measured in a few words; Per what its values are
@@ -79,31 +78,6 @@ type Run struct {
 	Parts             []Fraction
 }
 
-// Atom is one of a molecule's by its number, with where it stands; Bond joins two of them.
-type Atom struct {
-	N    int
-	Sign string
-	X, Y float64
-}
-
-type Bond struct{ From, To, Order int }
-
-// Molecule is one as its source lays it out.
-type Molecule struct {
-	ID, Name, Formula string
-	Atoms             []Atom
-	Bonds             []Bond
-	From              cited.Source
-}
-
-// Atom is that of a number; nil for none.
-func (m *Molecule) Atom(n int) *Atom {
-	if i := slices.IndexFunc(m.Atoms, func(a Atom) bool { return a.N == n }); i >= 0 {
-		return &m.Atoms[i]
-	}
-	return nil
-}
-
 // Solvent is what takes caffeine out. Subject is the ID of what tells how.
 type Solvent struct{ ID, Name, Formula, Subject string }
 
@@ -113,16 +87,16 @@ type List struct {
 	Values    *keyed.List[Value]
 	Gaps      *keyed.List[Gap]
 	Runs      []Run
-	Molecules *keyed.List[Molecule]
+	Molecules *keyed.List[molecules.Molecule]
 	Solvents  *keyed.List[Solvent]
 }
 
 // New is a list of what was measured.
-func New(studies []Study, values []Value, gaps []Gap, runs []Run, molecules []Molecule, solvents []Solvent) *List {
+func New(studies []Study, values []Value, gaps []Gap, runs []Run, drawn []molecules.Molecule, solvents []Solvent) *List {
 	return &List{
 		Studies: keyed.New(studies, func(s *Study) string { return s.ID }), Values: keyed.New(values, func(v *Value) string { return v.ID }),
 		Gaps: keyed.New(gaps, func(g *Gap) string { return g.ID }), Runs: runs,
-		Molecules: keyed.New(molecules, func(m *Molecule) string { return m.ID }), Solvents: keyed.New(solvents, func(s *Solvent) string { return s.ID }),
+		Molecules: keyed.New(drawn, func(m *molecules.Molecule) string { return m.ID }), Solvents: keyed.New(solvents, func(s *Solvent) string { return s.ID }),
 	}
 }
 

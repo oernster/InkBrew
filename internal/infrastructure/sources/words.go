@@ -5,9 +5,9 @@ package sources
 import (
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/passage"
+	"remarkablepro-common/domain/told"
 	"remarkablepro-common/infrastructure/sources"
 
-	"inkbrew/internal/domain/told"
 	"inkbrew/internal/infrastructure/packed"
 )
 

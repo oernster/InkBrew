@@ -7,9 +7,9 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/text"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/moments"
-	"inkbrew/internal/domain/told"
 )
 
 // plainly are the sorts that are told plainly and lead to one another (FR-068).

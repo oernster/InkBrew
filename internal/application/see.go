@@ -1,12 +1,13 @@
 package application
 
 import (
+	"remarkablepro-common/domain/told"
+
 	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/laboratory"
 	"inkbrew/internal/domain/subjects"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 // The pages one subject leads to in another. Each ID is one that is built in. What was chosen or

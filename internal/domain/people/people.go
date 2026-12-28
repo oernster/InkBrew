@@ -4,8 +4,7 @@ package people
 import (
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/keyed"
-
-	"inkbrew/internal/domain/told"
+	"remarkablepro-common/domain/told"
 )
 
 // Person is one of them. Life is the dates as a source prints them, empty where none does; LifeFrom that

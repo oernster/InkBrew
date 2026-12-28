@@ -8,6 +8,7 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/geography"
+	"remarkablepro-common/domain/harvests"
 	"remarkablepro-common/domain/ink"
 	"remarkablepro-common/domain/surface"
 	commonkit "remarkablepro-common/testkit"
@@ -197,7 +198,7 @@ func TestNothingIsAddedUp(t *testing.T) {
 	}
 	same(t, "China", seen["China, mainland"] != "" && seen["Taiwan"] != "" && seen["China"] == "", true)
 	total, _ := d.Growers.World.Harvest.In(d.Year())
-	same(t, "the world's flag is FAO's", total.Flag == growers.Estimated || total.Flag == growers.WorkedOut || total.Flag == growers.Official, true)
+	same(t, "the world's flag is FAO's", total.Flag == harvests.Estimated || total.Flag == harvests.WorkedOut || total.Flag == harvests.Official, true)
 	same(t, "and it is no row", seen["World"], "")
 }
 

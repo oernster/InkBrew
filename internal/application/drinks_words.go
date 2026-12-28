@@ -8,12 +8,12 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/gallery"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/customs"
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/things"
-	"inkbrew/internal/domain/told"
 )
 
 const (

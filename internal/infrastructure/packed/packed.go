@@ -11,6 +11,7 @@ import (
 	"image"
 	"io/fs"
 	"path"
+	"remarkablepro-common/domain/molecules"
 
 	"remarkablepro-common/domain/countries"
 	"remarkablepro-common/domain/cutaway"
@@ -18,7 +19,6 @@ import (
 
 	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/domain/customs"
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/groups"
 	"inkbrew/internal/domain/growers"
 	"inkbrew/internal/domain/measured"
@@ -29,6 +29,7 @@ import (
 	"inkbrew/internal/domain/species"
 	"inkbrew/internal/domain/subjects"
 	"inkbrew/internal/domain/things"
+	"remarkablepro-common/domain/gallery"
 )
 
 // The files, then the folders of the drawings, each by the ID of its mechanism, and of the
@@ -124,7 +125,7 @@ type lists struct {
 	values     []caffeine.Value
 	gaps       []caffeine.Gap
 	espresso   []caffeine.Run
-	molecules  []caffeine.Molecule
+	molecules  []molecules.Molecule
 	solvents   []caffeine.Solvent
 	moments    []moments.Moment
 	people     []people.Person

@@ -5,8 +5,7 @@ package things
 import (
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/keyed"
-
-	"inkbrew/internal/domain/told"
+	"remarkablepro-common/domain/told"
 )
 
 // Sort is what a thing is.

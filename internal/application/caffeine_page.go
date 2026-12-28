@@ -6,6 +6,7 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/molecules"
 
 	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/domain/subjects"
@@ -15,7 +16,7 @@ import (
 // it has, two sentences and the doors to what was measured. Curve is the espresso drawn on a door. Others
 // is the button to the subjects of its own words.
 type CaffeinePage struct {
-	Molecule *caffeine.Molecule
+	Molecule *molecules.Molecule
 	Atoms    []Atoms
 	Facts    []atlas.Row
 	Words    string
@@ -40,7 +41,7 @@ var elements = []Atoms{{Sign: "C", Name: "carbon"}, {Sign: "H", Name: "hydrogen"
 var chosen = []string{"The caffeine in coffee beans", "Caffeine has evolved"}
 
 // molecule is that of caffeine.
-func (d *Desk) molecule() *caffeine.Molecule { return &d.Caffeine.Molecules.All()[0] }
+func (d *Desk) molecule() *molecules.Molecule { return &d.Caffeine.Molecules.All()[0] }
 
 // ofThePlant are those sentences with their source.
 func (d *Desk) ofThePlant() (out cited.Words) {

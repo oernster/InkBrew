@@ -7,9 +7,9 @@ import (
 	"strings"
 
 	"remarkablepro-common/domain/letters"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/subjects"
-	"inkbrew/internal/domain/told"
 )
 
 // PlantLink is a way on from a page: what it says and the page it leads to.

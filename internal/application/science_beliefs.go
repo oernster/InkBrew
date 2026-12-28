@@ -11,10 +11,10 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/text"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/caffeine"
 	"inkbrew/internal/domain/subjects"
-	"inkbrew/internal/domain/told"
 )
 
 // beliefTest is what the app sets beside a belief: a title, the values of one study that bear on it and

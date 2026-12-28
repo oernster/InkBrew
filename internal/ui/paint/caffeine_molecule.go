@@ -4,6 +4,7 @@ import (
 	"image"
 	"math"
 
+	"remarkablepro-common/domain/molecules"
 	"remarkablepro-common/ui/atlas"
 	"remarkablepro-common/ui/canvas"
 	"remarkablepro-common/ui/screens"
@@ -15,7 +16,7 @@ import (
 
 // moleculeWhole draws a molecule in the middle of r: every atom, the hydrogens too, where its record puts it
 // with its sign on it (FR-055).
-func (s *sheet) moleculeWhole(r image.Rectangle, of *caffeine.Molecule) {
+func (s *sheet) moleculeWhole(r image.Rectangle, of *molecules.Molecule) {
 	const (
 		around             = 45  // what the outermost atoms need round their middles
 		unit               = 150 // how long a bond of one is that the sizes below are for
@@ -32,7 +33,7 @@ func (s *sheet) moleculeWhole(r image.Rectangle, of *caffeine.Molecule) {
 	r = r.Inset(around)
 	k := min(float64(r.Dx())/(high[0]-low[0]), float64(r.Dy())/(high[1]-low[1]))
 	size := k / unit
-	at := func(a *caffeine.Atom) [2]float64 {
+	at := func(a *molecules.Atom) [2]float64 {
 		return [2]float64{float64(r.Min.X+r.Max.X)/2 + (a.X-(low[0]+high[0])/2)*k, float64(r.Min.Y+r.Max.Y)/2 - (a.Y-(low[1]+high[1])/2)*k}
 	}
 	for _, b := range of.Bonds {

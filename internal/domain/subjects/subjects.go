@@ -5,8 +5,7 @@ package subjects
 import (
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/keyed"
-
-	"inkbrew/internal/domain/told"
+	"remarkablepro-common/domain/told"
 )
 
 // Sort is what a subject is, which says whose page shows it.

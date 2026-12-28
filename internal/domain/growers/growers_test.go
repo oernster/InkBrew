@@ -4,38 +4,11 @@ import (
 	"testing"
 
 	"remarkablepro-common/domain/geography"
+	"remarkablepro-common/domain/harvests"
 )
 
-func one(year int, value float64, flag string) Series {
-	return Series{Years: []int{year}, Values: []float64{value}, Flags: flag}
-}
-
-// FR-022 to FR-024, FR-026: a figure of a year has the word for its flag; a year that is not there is
-// not known, which is not the same as nothing grown.
-func TestAYear(t *testing.T) {
-	t.Parallel()
-	s := Series{Years: []int{2022, 2024}, Values: []float64{5, 0}, Flags: "AE"}
-	if f, ok := s.In(2022); !ok || f != (Figure{Value: 5, Flag: Official}) {
-		t.Errorf("2022 is %+v, %v", f, ok)
-	}
-	if _, ok := s.In(2023); ok {
-		t.Error("2023 is known")
-	}
-	for f, want := range map[Flag]string{Official: "official", Estimated: "estimated", WorkedOut: "worked out by FAO", Elsewhere: "from another body", 'Z': ""} {
-		if got := f.Said(); got != want {
-			t.Errorf("%c is %q", f, got)
-		}
-	}
-	for what, bad := range map[string]Series{
-		"no value": {Years: []int{1}, Flags: "A"}, "no flag": {Years: []int{1}, Values: []float64{1}}, "a strange flag": one(1, 1, "Z"), "out of order": {Years: []int{2, 1}, Values: []float64{1, 1}, Flags: "AA"},
-	} {
-		if bad.Holds() {
-			t.Errorf("%s holds", what)
-		}
-	}
-	if !s.Holds() || !(Series{}).Holds() {
-		t.Error("a good series does not hold")
-	}
+func one(year int, value float64, flag string) harvests.Series {
+	return harvests.Series{Years: []int{year}, Values: []float64{value}, Flags: flag}
 }
 
 // FR-022: each harvest is of one step, whose least belongs to it.
@@ -70,8 +43,8 @@ func TestFewExports(t *testing.T) {
 // of whom that is not known.
 func TestTheList(t *testing.T) {
 	t.Parallel()
-	l := New([]Country{{ID: "BR", Harvest: Series{Years: []int{2023, 2024}, Values: []float64{1, 2}, Flags: "AA"}}, {ID: "NI", Harvest: one(2023, 1, "A")}, {ID: "CV", Harvest: one(2024, 0, "A")}},
-		[]Place{{ID: "a", Country: "BR", Lon: -46, Lat: -20}}, []Protected{{ID: "b", Country: "BR"}}, []Country{{Harvest: Series{Years: []int{1961, 2024}, Values: []float64{1, 1}, Flags: "AA"}}})
+	l := New([]Country{{ID: "BR", Harvest: harvests.Series{Years: []int{2023, 2024}, Values: []float64{1, 2}, Flags: "AA"}}, {ID: "NI", Harvest: one(2023, 1, "A")}, {ID: "CV", Harvest: one(2024, 0, "A")}},
+		[]Place{{ID: "a", Country: "BR", Lon: -46, Lat: -20}}, []Protected{{ID: "b", Country: "BR"}}, []Country{{Harvest: harvests.Series{Years: []int{1961, 2024}, Values: []float64{1, 1}, Flags: "AA"}}})
 	if len(l.Of("BR")) != 1 || len(l.Of("NI")) != 0 || len(l.Bearing("BR")) != 1 || l.Of("BR")[0].At() != (geography.Place{Lon: -46, Lat: -20}) {
 		t.Error("the places of a country are not its own")
 	}

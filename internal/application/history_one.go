@@ -8,11 +8,11 @@ import (
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/application/credits"
 	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/gallery"
 	"remarkablepro-common/domain/text"
+	"remarkablepro-common/domain/told"
 
-	"inkbrew/internal/domain/gallery"
 	"inkbrew/internal/domain/moments"
-	"inkbrew/internal/domain/told"
 )
 
 // HistoryOne is the page of one moment, legend, person or custom. Name is what it is called; Title stands

@@ -7,8 +7,7 @@ import (
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/domain/dates"
 	"remarkablepro-common/domain/keyed"
-
-	"inkbrew/internal/domain/told"
+	"remarkablepro-common/domain/told"
 )
 
 // The sorts that are told plainly and can each be chosen (FR-068), with that of a story that is no

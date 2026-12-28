@@ -10,9 +10,9 @@ import (
 
 	"remarkablepro-common/application/atlas"
 	"remarkablepro-common/domain/geography"
+	"remarkablepro-common/domain/told"
 
 	"inkbrew/internal/domain/growers"
-	"inkbrew/internal/domain/told"
 )
 
 // PlaceMark is a growing place on the map of its country, in pixels from the corner of that map.

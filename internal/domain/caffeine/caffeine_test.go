@@ -3,13 +3,15 @@ package caffeine
 import (
 	"math"
 	"testing"
+
+	"remarkablepro-common/domain/molecules"
 )
 
 // FR-057: the values of a study are kept apart by what they are of.
 func TestTheBasesOfAStudy(t *testing.T) {
 	t.Parallel()
 	l := New([]Study{{ID: "s"}}, []Value{{ID: "1", Study: "s", Basis: "volume"}, {ID: "2", Study: "s", Basis: "mass"}, {ID: "3", Study: "s", Basis: "volume"}, {ID: "4", Study: "t", Basis: "cup"}},
-		[]Gap{{ID: "moka"}}, []Run{{Flow: 1}}, []Molecule{{ID: "caffeine", Atoms: []Atom{{N: 3, Sign: "N"}}}}, []Solvent{{ID: "water"}})
+		[]Gap{{ID: "moka"}}, []Run{{Flow: 1}}, []molecules.Molecule{{ID: "caffeine", Atoms: []molecules.Atom{{N: 3, Sign: "N"}}}}, []Solvent{{ID: "water"}})
 	if b := l.Bases("s"); len(b) != 2 || b[0] != "volume" || b[1] != "mass" || len(l.Of("s")) != 3 {
 		t.Errorf("its values are of %v", b)
 	}
