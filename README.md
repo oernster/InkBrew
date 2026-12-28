@@ -2,11 +2,10 @@
 
 For your delectation: a complete discussion of coffee; from bean to pot for your eInk reMarkable Paper Pro device
 
-![The front page in landscape: the coffee of the day beside the eleven subjects](cmd/screenshot/testdata/inkbrew-front-landscape.png)
+![The front page in landscape: the coffee of the day beside the eleven subjects](docs/inkbrew-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
-tablet shows the [portrait page](cmd/screenshot/testdata/inkbrew-front-portrait.png).
-Grey boxes stand where the app shows photographs.*
+tablet shows the [portrait page](docs/inkbrew-front-portrait.png).*
 
 It goes from a country that grows coffee to the plant, to what is done to the bean, to the grinder, to the
 pot and to the drink, hot or cold. Everything but the full articles is built in, so that part needs no network.
