@@ -1,0 +1,8 @@
+[
+{"ID": "wire", "Width": 4.5},
+{"ID": "current", "Width": 8, "Casing": 14, "Moves": true},
+{"ID": "stop", "Width": 6, "Casing": 9, "On": 20, "Off": 12},
+{"ID": "mesh", "Width": 11, "On": 13, "Off": 9},
+{"ID": "pierced", "Width": 7, "On": 12, "Off": 8},
+{"ID": "stream", "Width": 20, "Core": 13, "Thread": 3, "On": 16, "Off": 12}
+]

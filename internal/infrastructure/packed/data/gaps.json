@@ -1,0 +1,5 @@
+[
+{"ID": "moka", "Name": "Moka coffee", "Words": ["The one open study that was found prints more caffeine than its coffee could have given. None of its values is shown."], "See": ["thing/moka"]},
+{"ID": "turkish", "Name": "Turkish coffee", "Words": ["No open study that measured it was found.", "The survey table of the United States has a figure. It was worked out from a recipe; no coffee was analysed."], "See": ["thing/turkish"]},
+{"ID": "decaf", "Name": "Brewed decaffeinated coffee", "Words": ["Nine capsules made 1.82 to 4.57 mg each. No other analysis of the drink was found.", "The powder for instant coffee was analysed: 122 mg in 100 g in the United States and 160 mg in Australia. It is not free of caffeine."], "See": ["page/decaf", "study/usda_sr"]}
+]

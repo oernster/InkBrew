@@ -1,0 +1,6 @@
+[
+{"ID": "water", "Name": "Water", "Formula": "H₂O", "Subject": "decaf-water"},
+{"ID": "carbon-dioxide", "Name": "Carbon dioxide", "Formula": "CO₂", "Subject": "decaf-carbon-dioxide"},
+{"ID": "ethyl-acetate", "Name": "Ethyl acetate", "Formula": "C₄H₈O₂", "Subject": "decaf-solvents"},
+{"ID": "dichloromethane", "Name": "Dichloromethane", "Formula": "CH₂Cl₂", "Subject": "decaf-solvents"}
+]

@@ -1,0 +1,13 @@
+[
+{"ID": "unroasted", "Name": "Unroasted", "Fahrenheit": 75, "Photograph": "roast-colour-330"},
+{"ID": "drying", "Name": "Drying", "Fahrenheit": 330, "Photograph": "roast-colour-331"},
+{"ID": "cinnamon", "Name": "Cinnamon", "Fahrenheit": 385, "Photograph": "roast-colour-332"},
+{"ID": "new-england", "Name": "New England", "Fahrenheit": 400, "Photograph": "roast-colour-333"},
+{"ID": "american", "Name": "American", "Fahrenheit": 410, "Photograph": "roast-colour-334"},
+{"ID": "city", "Name": "City", "Fahrenheit": 425, "Photograph": "roast-colour-335"},
+{"ID": "full-city", "Name": "Full city", "Fahrenheit": 440, "Photograph": "roast-colour-336"},
+{"ID": "vienna", "Name": "Vienna", "Fahrenheit": 450, "Photograph": "roast-colour-337"},
+{"ID": "french", "Name": "French", "Fahrenheit": 460, "Photograph": "roast-colour-338"},
+{"ID": "italian", "Name": "Italian", "Fahrenheit": 470, "Photograph": "roast-colour-339"},
+{"ID": "spanish", "Name": "Spanish", "Fahrenheit": 480, "Photograph": "roast-colour-656"}
+]

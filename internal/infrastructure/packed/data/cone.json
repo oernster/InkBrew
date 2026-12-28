@@ -1,0 +1,7 @@
+[
+{"ID": "coarse", "Name": "Coarse", "Drained": "175 ± 5", "Drink": "263 ± 3", "Solids": "1.17 ± 0.08", "Extraction": "15.4 ± 1.2"},
+{"ID": "medium-coarse", "Name": "Medium-coarse", "Drained": "182 ± 10", "Drink": "261 ± 5", "Solids": "1.20 ± 0.05", "Extraction": "15.7 ± 1.0"},
+{"ID": "medium", "Name": "Medium", "Drained": "203 ± 22", "Drink": "258 ± 3", "Solids": "1.45 ± 0.10", "Extraction": "18.8 ± 1.5"},
+{"ID": "medium-fine", "Name": "Medium-fine", "Drained": "234 ± 17", "Drink": "254 ± 4", "Solids": "1.55 ± 0.09", "Extraction": "19.7 ± 1.4"},
+{"ID": "fine", "Name": "Fine", "Drained": "258 ± 24", "Drink": "250 ± 7", "Solids": "1.64 ± 0.08", "Extraction": "20.6 ± 1.5"}
+]

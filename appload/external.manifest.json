@@ -1,0 +1,8 @@
+{
+  "id": "inkbrew",
+  "name": "InkBrew",
+  "description": "Coffee from bean to pot: where it grows, the plant, roasting, grinding, brewers cut open, recipes, drinks hot and cold, measured caffeine, its science, its history and a small laboratory.",
+  "application": "inkbrew",
+  "qtfb": true,
+  "supportsRotation": true
+}
