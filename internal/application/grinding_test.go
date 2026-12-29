@@ -80,7 +80,7 @@ func TestAGrinder(t *testing.T) {
 	same(t, "its drawing", d.Page().Grinding.CutAt, CutAt{Mechanism: "bladegrinder"})
 }
 
-// FR-012: the arrows go round the grinders in the order they are shown in, the burrs last; they change
+// FR-040: the arrows go round the grinders in the order they are shown in, the burrs last; they change
 // nothing on the other pages.
 func TestTheArrowsOfAGrinder(t *testing.T) {
 	t.Parallel()

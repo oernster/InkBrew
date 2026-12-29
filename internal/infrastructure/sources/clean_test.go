@@ -13,7 +13,7 @@ import (
 // cookbook opens the name of a page of the one other wiki.
 const cookbook = "Wikibooks: "
 
-// FR-011, FR-012, FR-020: every sentence built in is whole and has nothing of its page's own about it;
+// FR-003, FR-011, FR-020: every sentence built in is whole and has nothing of its page's own about it;
 // every photograph has its maker, a licence that lets it be passed on and its page. A line of what goes into a recipe is
 // no sentence.
 func TestTheWordsAreClean(t *testing.T) {

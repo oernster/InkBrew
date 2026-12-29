@@ -13,7 +13,7 @@ import (
 	"inkbrew/internal/domain/moments"
 )
 
-// FR-009, FR-021, FR-025, FR-039, FR-042, FR-053, FR-070: each thing has its page, which stands in its own
+// FR-009, FR-021, FR-025, FR-042, FR-044, FR-053, FR-070: each thing has its page, which stands in its own
 // subject; what was left elsewhere stays.
 func TestTheWaysFromOneToAnother(t *testing.T) {
 	t.Parallel()
@@ -161,7 +161,7 @@ func TestIntoTheLaboratory(t *testing.T) {
 	same(t, "some go there and some do not", put > 0 && not > 0, true)
 }
 
-// FR-038, FR-039: a mechanism's page has the drawing of the stage showing with what it is drawn with;
+// FR-044: a mechanism's page has the drawing of the stage showing with what it is drawn with;
 // another subject's page has none.
 func TestWhatIsCutOpen(t *testing.T) {
 	t.Parallel()

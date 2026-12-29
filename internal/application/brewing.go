@@ -25,7 +25,7 @@ const (
 	brewingViews
 )
 
-// instant is the thing whose page is its own (FR-049).
+// instant is the thing whose page is its own (FR-042).
 const instant = "instant"
 
 // BrewingAt is where the reader is among the brewers. Way is the ID of a group, Brewer that of a

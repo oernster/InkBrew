@@ -64,7 +64,7 @@ func built() (all packed.All, every int) {
 	}, every
 }
 
-// FR-012: every sentence built in is one that is checked, wherever it stands.
+// FR-011: every sentence built in is one that is checked, wherever it stands.
 func TestEverythingBuiltInIsChecked(t *testing.T) {
 	t.Parallel()
 	all, every := built()
@@ -79,7 +79,7 @@ func TestEverythingBuiltInIsChecked(t *testing.T) {
 	}
 }
 
-// FR-012: every photograph is made; the credits name each with its maker and licence, then every
+// FR-003: every photograph is made; the credits name each with its maker and licence, then every
 // article, paper, patent and table once.
 func TestTheCreditsNameEverySource(t *testing.T) {
 	t.Parallel()

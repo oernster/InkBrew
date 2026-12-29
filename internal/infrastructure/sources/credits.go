@@ -119,7 +119,7 @@ func named(all packed.All) (out []cited.Source) {
 }
 
 // Credits are the sources of everything built in with whoever made the photographs, as
-// SOURCES.md says it (FR-012).
+// SOURCES.md says it (FR-003).
 func Credits(all packed.All) string {
 	return sources.Credited(sources.Heads{Photographs: photographsHead, Articles: articlesHead, Pages: pagesHead, Foot: figuresHead}, Shots(all), named(all))
 }

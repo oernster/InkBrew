@@ -238,7 +238,7 @@ func TestWhereABrewerLeads(t *testing.T) {
 	}
 }
 
-// FR-049, FR-048: instant coffee has a page of its own with each of its recipes, what they were made for
+// FR-042, FR-047: instant coffee has a page of its own with each of its recipes, what they were made for
 // and how it is dried.
 func TestInstantCoffee(t *testing.T) {
 	t.Parallel()
@@ -258,7 +258,7 @@ func TestInstantCoffee(t *testing.T) {
 	same(t, "back to its group", d.Head().Title, "Instant, capsules and pods")
 }
 
-// FR-012: the arrows go through every group, through the brewers of all of them and through the recipes
+// FR-042, FR-046: the arrows go through every group, through the brewers of all of them and through the recipes
 // as they are listed; the last leads to the first.
 func TestGoingOnAmongTheBrewers(t *testing.T) {
 	t.Parallel()
@@ -290,7 +290,7 @@ func TestGoingOnAmongTheBrewers(t *testing.T) {
 	round("all of the cold ones", len(cold))
 }
 
-// FR-018: a note belongs to the brewer or the recipe showing; the pages of many have none.
+// FR-016: a note belongs to the brewer or the recipe showing; the pages of many have none.
 func TestNotesOfABrewer(t *testing.T) {
 	t.Parallel()
 	d := opened()

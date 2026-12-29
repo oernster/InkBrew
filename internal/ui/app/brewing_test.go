@@ -116,7 +116,7 @@ func TestARecipeIsWorkedWith(t *testing.T) {
 	r.Sees("laboratory")
 }
 
-// FR-049: instant coffee has the button to its recipes on its own page.
+// FR-042: instant coffee has the button to its recipes on its own page.
 func TestInstantCoffeeOpens(t *testing.T) {
 	t.Parallel()
 	r := opened(t, application.Brewing)

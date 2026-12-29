@@ -23,7 +23,7 @@ func (r rig) laboratoryFits(v application.LaboratoryView, what string, change fu
 	r.Fits(what, r.p.Laboratory(r.Head(), r.TheLaboratory()))
 }
 
-// NFR-SIZE-001, FR-072: the pages of the experiments hold their words at every limit of every setting.
+// FR-072, NFR-LEGIBLE-001: the pages of the experiments hold their words at every limit of every setting.
 func TestLaboratoryFits(t *testing.T) {
 	over(t, func(r rig) {
 		r.Show(application.Laboratory)

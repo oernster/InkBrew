@@ -18,7 +18,7 @@ func (r rig) scienceShown(page int, article bool, says string) atlas.Drawn {
 	return r.p.Science(r.Head(), r.TheScience(), page, article, says)
 }
 
-// NFR-SIZE-001: every page of the list, every principle and every belief hold their words.
+// NFR-LEGIBLE-001: every page of the list, every principle and every belief hold their words.
 func TestScienceFits(t *testing.T) {
 	over(t, func(r rig) {
 		r.Show(application.Science)
@@ -49,7 +49,7 @@ func TestScienceFits(t *testing.T) {
 	})
 }
 
-// NFR-SIZE-001: the credit under a page of the list, of a principle, of a belief and of an experiment is one line.
+// NFR-LEGIBLE-001: the credit under a page of the list, of a principle, of a belief and of an experiment is one line.
 func TestScienceCreditsAreOneLine(t *testing.T) {
 	over(t, func(r rig) {
 		room := r.p.Geometry().Room()

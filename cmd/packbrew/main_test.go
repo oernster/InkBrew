@@ -41,14 +41,14 @@ func bench(t *testing.T, plant ...string) packer {
 	return packer{Holding: sourcekit.Holding(t, has), all: all}
 }
 
-// FR-012: a good list passes each part, makes its photographs alone and writes its credits.
+// FR-003, FR-011: a good list passes each part, makes its photographs alone and writes its credits.
 func TestAGoodListPasses(t *testing.T) {
 	t.Parallel()
 	p := bench(t)
 	sourcekit.Good{In: packed.Photographs, Key: "pot", Credit: "| A pot | "}.Passes(t, p.Holding, p.parts())
 }
 
-// FR-012: whatever its source does not have stops the part that checks it, with the name of what it is
+// FR-011: whatever its source does not have stops the part that checks it, with the name of what it is
 // of.
 func TestEachPartFindsItsFault(t *testing.T) {
 	t.Parallel()

@@ -150,7 +150,7 @@ func TestTheListsOfThePlant(t *testing.T) {
 	same(t, "no bar over nothing", few.TheListOfThePlant().Bar, "")
 }
 
-// FR-009, FR-012: each page leads back to its list, the arrows stop at the ends of the list and leave out
+// FR-021, FR-030: each page leads back to its list, the arrows stop at the ends of the list and leave out
 // what has no such page.
 func TestTheWaysThroughThePlant(t *testing.T) {
 	t.Parallel()
