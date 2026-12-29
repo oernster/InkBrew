@@ -45,7 +45,7 @@ func (d *Desk) under() (out [subjectCount]string) {
 		return fmt.Sprintf("%d drinks", len(d.Wares.Of(sorts...)))
 	}
 	return [subjectCount]string{
-		World:      fmt.Sprintf("%d growing places", len(d.Growers.Growing(d.Growers.Last()))),
+		World:      fmt.Sprintf("%d countries", len(d.Growers.Growing(d.Growers.Last()))),
 		Plant:      fmt.Sprintf("%d species", len(d.Species.All())),
 		Bean:       fmt.Sprintf("%d degrees of roast", len(d.Measured.Degrees.All())),
 		Grinding:   fmt.Sprintf("%d grinders", len(d.Wares.Of(things.Grinder))),

@@ -37,7 +37,7 @@ drinks coffee and wonders about it. A jar of instant coffee is as welcome as a l
   harms it.
 - **Bean:** the steps from the cherry to the roast; one coffee at eleven degrees of roast; four roasts as they were measured.
 - **Grinding:** 7 grinders and three measured grinds.
-- **Brewing:** 37 brewers in six groups with their tools, 23 mechanisms cut open in 45 stages and 59 recipes. No recipe for cold brew
+- **Brewing:** 37 brewers in five groups with their tools, 23 mechanisms cut open in 45 stages and 59 recipes. No recipe for cold brew
   steeps it above 5 °C.
 - **Hot coffee and Cold coffee:** 45 and 18 drinks. Where a source gives proportions a cup is drawn by them.
 - **Caffeine:** 270 measurements of 18 studies and food tables, each with its unit, what it is counted against and its
@@ -94,7 +94,7 @@ On Windows, [InkFoundry](https://ernster.dev/InkFoundry/) does it:
 
 Prepare the tablet once with the
 [setup guide](https://github.com/oernster/reMarkablePro-common/blob/main/SETUP.md).
-Then, with Go 1.26 installed:
+Then, with Go 1.26 installed and the computer online:
 
 ```powershell
 git clone https://github.com/oernster/InkBrew.git
@@ -127,6 +127,7 @@ After a reMarkable software update, AppLoad has to be
 
 - [REQUIREMENTS.md](REQUIREMENTS.md): what it does and the test behind each rule
 - [ARCHITECTURE.md](ARCHITECTURE.md): the layers and the decisions
+- [DECISIONS-TRADEOFFS.md](DECISIONS-TRADEOFFS.md): what was chosen, what it costs and why
 - [TESTING.md](TESTING.md): the gate and what each suite proves
 - [DEVELOPMENT.md](DEVELOPMENT.md): working on it from source
 

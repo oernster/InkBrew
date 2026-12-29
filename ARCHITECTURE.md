@@ -1,7 +1,8 @@
 # Architecture
 
 The requirements live in [REQUIREMENTS.md](REQUIREMENTS.md). The approved screens
-are the golden images in `cmd/screenshot/testdata`, one for each layout.
+are the golden images in `cmd/screenshot/testdata`, one for each layout. What each choice costs is in
+[DECISIONS-TRADEOFFS.md](DECISIONS-TRADEOFFS.md).
 
 ## 1. Invariants
 

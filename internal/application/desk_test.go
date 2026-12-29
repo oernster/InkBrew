@@ -55,7 +55,7 @@ func TestTheSubjects(t *testing.T) {
 		same(t, "its title", d.Head().Title, s.String())
 		said = append(said, s.String()+": "+of.Under[i])
 	}
-	same(t, "the tiles", strings.Join(said, "; "), "World: 78 growing places; Plant: 134 species; Bean: 11 degrees of roast; Grinding: 7 grinders; Brewing: 37 brewers; Hot coffee: 45 drinks; Cold coffee: 18 drinks; Caffeine: 270 measurements; Science: 69 subjects; History: 185 moments; Laboratory: 4 experiments")
+	same(t, "the tiles", strings.Join(said, "; "), "World: 78 countries; Plant: 134 species; Bean: 11 degrees of roast; Grinding: 7 grinders; Brewing: 37 brewers; Hot coffee: 45 drinks; Cold coffee: 18 drinks; Caffeine: 270 measurements; Science: 69 subjects; History: 185 moments; Laboratory: 4 experiments")
 }
 
 // FR-009: every start shows the front page; the first has the settings every experiment starts
