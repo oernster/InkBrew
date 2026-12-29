@@ -165,7 +165,7 @@ func (d *Desk) SeeExperiment(v LaboratoryView) {
 	d.page.Subject, d.page.Laboratory.View = Laboratory, v
 }
 
-// SeeValueInTheLaboratory sets a cup of the amount to a measured value and shows it (FR-060): the first
+// SeeValueInTheLaboratory sets a cup of the amount to a measured value and shows it (FR-076): the first
 // one unless the second asked for it. It is false for a value of no volume and for one that the
 // experiment cannot be set to, which change nothing.
 func (d *Desk) SeeValueInTheLaboratory(id string) bool {

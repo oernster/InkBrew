@@ -35,7 +35,7 @@ func marked(s *sheet, r image.Rectangle) (n int) {
 	return n
 }
 
-// FR-038: every stage of every mechanism is drawn within its room.
+// FR-044: every stage of every mechanism is drawn within its room.
 func TestEveryStageKeepsToItsRoom(t *testing.T) {
 	t.Parallel()
 	// The casing of an arrow and the line round a surface go out so far.

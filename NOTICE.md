@@ -63,8 +63,7 @@ names its source. Where its printed words are unclear, the steps are told in pla
 `studies.json`, `values.json` and `espresso.json` hold what 16 open papers print, under CC BY 4.0, with the table of the US Department of
 Agriculture (SR Legacy, CC0 1.0) and the Australian Food Composition Database, Release 3, of Food Standards Australia New
 Zealand (CC BY 4.0). No value is changed. The measured roasts and grinds come from open papers too, under CC BY 4.0. [SOURCES.md](SOURCES.md)
-names that of the roasts; that of the grinds is Lee and Chang, npj Science of Food, 2026,
-<https://pmc.ncbi.nlm.nih.gov/articles/PMC13812066/>.
+names each.
 
 The grain sizes of `grinds.json` come from the data published with their paper under the MIT licence:
 

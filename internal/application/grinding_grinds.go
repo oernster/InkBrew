@@ -11,12 +11,6 @@ import (
 	"inkbrew/internal/domain/things"
 )
 
-// The study the grinds were measured in; the file it gives its sizes in.
-var (
-	grindStudy = cited.Source{Name: "Lee and Chang, npj Science of Food, 2026", Address: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812066/", Licence: "CC BY 4.0"}
-	grindFile  = cited.Source{Name: "FilterCoffee, commit 1062daa", Address: "https://github.com/Byoung-Yong/FilterCoffee", Licence: "MIT licence"}
-)
-
 // GrindsPage is what was measured of the grounds: three grinds by the size of their grains, then five of one
 // coffee drawn through a cone (FR-041).
 type GrindsPage struct {
@@ -70,7 +64,7 @@ func (t grindingTopic) Behind() (heading string, words []string) {
 	return Grinding.String(), append(credits.Sources(of),
 		"Photographs from Wikimedia Commons: "+strings.Join(pictures, "; ")+".",
 		"No photograph under a free licence is held of these, so InkBrew draws them: "+strings.Join(drawn, "; ")+". No words are held of these: "+strings.Join(bare, "; ")+". No source read gives a place or a date for any of the "+fmt.Sprint(len(t.Wares.Of(things.Grinder)))+" grinders, so each says that it is not known.",
-		"The measured grinds are of one study: "+inFull(grindStudy)+" The shares by size are from its data: "+inFull(grindFile),
+		"The measured grinds are of one study: "+inFull(measured.GrindStudy)+" The shares by size are from its data: "+inFull(measured.GrindFile),
 		"Those shares are of the volume of the grains and not of their surface. The file rounds each size to a whole micrometre, so two of its groups both read 6 and each line has an upright step there. The shares of a grind do not add to 100: compare the shapes of the lines. The widths that the paper names a grind by do not come out of the file again, so they are left out.",
 		"The drawings of the burrs and of the grinders cut open are InkBrew's own. They explain, are not to scale and are of no one maker's grinder.",
 	)

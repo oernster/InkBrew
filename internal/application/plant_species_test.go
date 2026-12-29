@@ -162,7 +162,7 @@ func TestTheCherryCutThrough(t *testing.T) {
 	same(t, "its credit", bare.Head().Credit, "Drawing: InkBrew.")
 }
 
-// FR-009, FR-021: what a record leads to stands as it is named; what is not there is left out.
+// FR-021: what a record leads to stands as it is named; what is not there is left out.
 func TestWhereASubjectLeads(t *testing.T) {
 	t.Parallel()
 	paper := cited.Words{Sentences: []string{"One."}, From: cited.Source{Name: "A Writer and others, On coffee, Journal 2020", Licence: "CC BY 4.0"}}

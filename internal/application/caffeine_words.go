@@ -156,7 +156,7 @@ func (t caffeineTopic) Matter() (atlas.Thing, bool) {
 // valueKey is before the ID of a value in the name of its notes.
 const valueKey = "value/"
 
-// Keyed finds the value that some notes are of (FR-010): Find does not have each of them.
+// Keyed finds the value that some notes are of (FR-016): Find does not have each of them.
 func (t caffeineTopic) Keyed(key string) (Page, bool) {
 	id, of := strings.CutPrefix(key, valueKey)
 	return Page{Subject: Caffeine, Caffeine: CaffeineAt{View: OneValue, Value: id}}, of && t.Desk.Caffeine.Values.One(id) != nil

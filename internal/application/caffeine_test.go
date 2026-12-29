@@ -76,7 +76,7 @@ func TestTheHeadsOfCaffeine(t *testing.T) {
 	}
 }
 
-// FR-006, FR-010: a value is called by its study and by what it says, in the bookmarks and over its notes;
+// FR-006, FR-016: a value is called by its study and by what it says, in the bookmarks and over its notes;
 // a study by who made it.
 func TestWhatAValueIsCalled(t *testing.T) {
 	t.Parallel()
@@ -262,7 +262,7 @@ func TestBehindTheValues(t *testing.T) {
 	}
 }
 
-// FR-010: the notes of a value, of a study and of a subject are apart and each leads back to its page; the
+// FR-016: the notes of a value, of a study and of a subject are apart and each leads back to its page; the
 // pages of many things have none. Notes of a value that is not there are not listed.
 func TestTheNotesOfCaffeine(t *testing.T) {
 	t.Parallel()

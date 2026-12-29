@@ -192,7 +192,7 @@ func TestTheCustoms(t *testing.T) {
 	same(t, "its moments", page.List.Title, "Moments in Ethiopia and Eritrea")
 }
 
-// FR-013, FR-009: a page of history is found by its names and is mended where what it shows is gone.
+// FR-009, FR-014: a page of history is found by its names and is mended where what it shows is gone.
 func TestHistoryIsFoundAndMended(t *testing.T) {
 	t.Parallel()
 	d := opened(
@@ -216,7 +216,7 @@ func TestHistoryIsFoundAndMended(t *testing.T) {
 	same(t, "back", d.Page().History.View, ThroughTime)
 }
 
-// FR-011: the page behind a photograph says who made it and under what licence.
+// FR-003, FR-004: the page behind a photograph says who made it and under what licence.
 func TestBehindAPageOfHistory(t *testing.T) {
 	t.Parallel()
 	d := opened()

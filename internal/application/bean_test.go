@@ -164,7 +164,7 @@ func TestKopiLuwak(t *testing.T) {
 	}
 }
 
-// FR-003, FR-008, FR-014, FR-016: what a page of the bean is called, is from and is found by.
+// FR-003, FR-014, FR-016: what a page of the bean is called, is from and is found by.
 func TestWhatThePagesOfTheBeanAreCalled(t *testing.T) {
 	t.Parallel()
 	d := opened()
@@ -188,7 +188,7 @@ func TestWhatThePagesOfTheBeanAreCalled(t *testing.T) {
 	same(t, "and by its heat", d.Find("480 °F").Rows[0].Name, "Spanish, 480 °F")
 }
 
-// FR-038: where a step's page has room for one of its photographs its credit names that one alone.
+// FR-003: where a step's page has room for one of its photographs its credit names that one alone.
 func TestTheCreditOfOnePhotograph(t *testing.T) {
 	t.Parallel()
 	d := opened()

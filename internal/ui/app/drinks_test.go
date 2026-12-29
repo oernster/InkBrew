@@ -38,7 +38,7 @@ func TestDrinksOpens(t *testing.T) {
 	r.Sees("Cold coffee")
 }
 
-// FR-050, FR-016, FR-052: a group's button opens its list, whose pages turn; a drink opens from there with
+// FR-050, FR-052: a group's button opens its list, whose pages turn; a drink opens from there with
 // its arrows and what it leads to.
 func TestAmongTheDrinks(t *testing.T) {
 	t.Parallel()

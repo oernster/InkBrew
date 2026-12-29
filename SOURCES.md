@@ -588,6 +588,7 @@ Whole sentences, figures and the dates of patents.
 | [Cwiková and others, 2022: Effects of Different Processing Methods of Coffee Arabica on Colour, Acrylamide, Caffeine, Chlorogenic Acid, and Polyphenol Content](https://pmc.ncbi.nlm.nih.gov/articles/PMC9602387/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [F. M. Farmer, The Boston Cooking-School Cook Book, 1906](https://www.gutenberg.org/ebooks/65061) | Public domain |
 | [Febrianto and Zhu, 2026](https://doi.org/10.1111/1541-4337.70503) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [FilterCoffee, commit 1062daa](https://github.com/Byoung-Yong/FilterCoffee) | MIT licence |
 | [Fuller and Rao, 2017](https://doi.org/10.1038/s41598-017-18247-4) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Fuller and Rao, 2017: The Effect of Time, Roasting Temperature, and Grind Size on Caffeine and Chlorogenic Acid Concentrations in Cold Brew Coffee](https://pmc.ncbi.nlm.nih.gov/articles/PMC5740146/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Grzegorzewski and others, 2022](https://doi.org/10.3389/fphar.2021.752826) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
@@ -595,6 +596,7 @@ Whole sentences, figures and the dates of patents.
 | [Heo and others, 2020: Analysis of Caffeine, Chlorogenic Acid, Trigonelline, and Volatile Compounds in Cold Brew Coffee Using High-Performance Liquid Chromatography and Solid-Phase Microextraction: Gas Chromatography-Mass Spectrometry](https://pmc.ncbi.nlm.nih.gov/articles/PMC7760992/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Janda and others, Mineral Composition and Antioxidant Potential of Coffee Beverages Depending on the Brewing Method, 2020](https://doi.org/10.3390/foods9020121) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Lapčíková and others, Effect of Extraction Methods on Aroma Profile, Antioxidant Activity and Sensory Acceptability of Specialty Coffee Brews, 2023](https://doi.org/10.3390/foods12224125) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Lee and Chang, npj Science of Food, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13812066/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Liang and others, An equilibrium desorption model for the strength and extraction yield of full immersion brewed coffee, 2021](https://doi.org/10.1038/s41598-021-85787-1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Lindsey and others, 2024](https://doi.org/10.1038/s41598-024-80385-3) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Lindsey and others, 2024: Caffeine content in filter coffee brews as a function of degree of roast and extraction yield](https://pmc.ncbi.nlm.nih.gov/articles/PMC11586412/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |

@@ -6,7 +6,7 @@ import (
 	"remarkablepro-common/domain/cutaway"
 )
 
-// FR-045: the key of a stage has what that stage shows and no more, in the order of the mechanism's.
+// FR-044: the key of a stage has what that stage shows and no more, in the order of the mechanism's.
 func TestTheKeyOfAStage(t *testing.T) {
 	t.Parallel()
 	drawn := map[string][]cutaway.Stage{"moka": {{Surfaces: []cutaway.Surface{{Role: "steam"}, {Role: "water"}, {Role: "metal"}}}}}

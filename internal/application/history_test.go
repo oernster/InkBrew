@@ -236,7 +236,7 @@ func TestWhatIsToldPlainly(t *testing.T) {
 	same(t, "to another sort", d.TheHistory().Sort, moments.Land)
 }
 
-// FR-066, FR-005: the arrows of a moment go to the one before and after it by date; a list opens one by its
+// FR-066: the arrows of a moment go to the one before and after it by date; a list opens one by its
 // place among all the moments.
 func TestFromMomentToMoment(t *testing.T) {
 	t.Parallel()

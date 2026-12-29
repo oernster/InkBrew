@@ -239,7 +239,7 @@ func TestTheRestOfABelief(t *testing.T) {
 	}
 }
 
-// NFR-ACCURATE-001: no reader sees the number of a paper: the credits name its authors and year.
+// FR-003: no reader sees the number of a paper: the credits name its authors and year.
 func TestNoPaperIsANumber(t *testing.T) {
 	t.Parallel()
 	d := opened()
@@ -251,7 +251,7 @@ func TestNoPaperIsANumber(t *testing.T) {
 	}
 }
 
-// FR-011, FR-006, FR-012: a principle is found by its name, kept by it and has the article its words are
+// FR-006, FR-012, FR-014: a principle is found by its name, kept by it and has the article its words are
 // from; the list has none.
 func TestAPrincipleIsFoundAndKept(t *testing.T) {
 	t.Parallel()

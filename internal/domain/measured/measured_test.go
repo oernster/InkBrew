@@ -2,7 +2,7 @@ package measured
 
 import "testing"
 
-// FR-038: the heat of a degree of roast is told in degrees Celsius too.
+// FR-036: the heat of a degree of roast is told in degrees Celsius too.
 func TestTheHeatOfARoast(t *testing.T) {
 	t.Parallel()
 	for f, c := range map[int]int{75: 24, 212: 100, 440: 227} {

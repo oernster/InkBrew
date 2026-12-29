@@ -59,7 +59,7 @@ func TestEveryExperiment(t *testing.T) {
 	}
 }
 
-// FR-009, FR-011: an experiment that is found opens as it was left.
+// FR-009, FR-014: an experiment that is found opens as it was left.
 func TestAnExperimentIsFoundAsItWasLeft(t *testing.T) {
 	t.Parallel()
 	d := opened()

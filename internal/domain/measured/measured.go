@@ -2,7 +2,16 @@
 // by the minute, three grinds by the size of their grains and five drawn through a cone.
 package measured
 
-import "remarkablepro-common/domain/keyed"
+import (
+	"remarkablepro-common/domain/cited"
+	"remarkablepro-common/domain/keyed"
+)
+
+// The study the grinds were measured in; the file it gives its sizes in.
+var (
+	GrindStudy = cited.Source{Name: "Lee and Chang, npj Science of Food, 2026", Address: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812066/", Licence: "CC BY 4.0"}
+	GrindFile  = cited.Source{Name: "FilterCoffee, commit 1062daa", Address: "https://github.com/Byoung-Yong/FilterCoffee", Licence: "MIT licence"}
+)
 
 // Degree is a degree of roast: the heat at which the beans in its photograph were taken out.
 type Degree struct {

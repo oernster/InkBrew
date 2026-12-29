@@ -9,6 +9,7 @@ import (
 	"remarkablepro-common/domain/cited"
 
 	"inkbrew/internal/domain/groups"
+	"inkbrew/internal/domain/measured"
 	"inkbrew/internal/domain/things"
 )
 
@@ -81,7 +82,7 @@ func (t grindingTopic) Credits() string {
 	case OneGrinder:
 		return t.grinderCredit()
 	case MeasuredGrinds:
-		return grindStudy.Name + ", " + grindStudy.Licence + "; its data file, " + grindFile.Licence + "."
+		return measured.GrindStudy.Name + ", " + measured.GrindStudy.Licence + "; its data file, " + measured.GrindFile.Licence + "."
 	}
 	return "Words: " + credits.Line(t.told()) + ". Photographs: credited on each grinder's page. " + ourDrawings
 }

@@ -179,7 +179,7 @@ func from(low, high float64) atlas.Scale {
 	}
 }
 
-// PutInTheLaboratory sets the first cup of the experiment to the value showing (FR-060).
+// PutInTheLaboratory sets the first cup of the experiment to the value showing (FR-076).
 func (d *Desk) PutInTheLaboratory() { d.SeeValueInTheLaboratory(d.page.Caffeine.Value) }
 
 // SeeItsStudy shows the chart that the value showing is in, with that value marked.

@@ -2,7 +2,7 @@ package species
 
 import "testing"
 
-// FR-030: a country has the species that are from there apart from those brought there; one that has
+// FR-031: a country has the species that are from there apart from those brought there; one that has
 // died out there is neither.
 func TestTheSpeciesOfACountry(t *testing.T) {
 	t.Parallel()

@@ -6,6 +6,7 @@ import (
 	"remarkablepro-common/domain/cited"
 	"remarkablepro-common/infrastructure/sources"
 
+	"inkbrew/internal/domain/measured"
 	"inkbrew/internal/infrastructure/packed"
 )
 
@@ -115,6 +116,7 @@ func named(all packed.All) (out []cited.Source) {
 	for _, v := range all.People.All() {
 		take(v.LifeFrom)
 	}
+	take(measured.GrindStudy, measured.GrindFile)
 	return out
 }
 

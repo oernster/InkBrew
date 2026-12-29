@@ -13,7 +13,7 @@ import (
 	"inkbrew/internal/domain/moments"
 )
 
-// FR-009, FR-021, FR-025, FR-042, FR-044, FR-053, FR-070: each thing has its page, which stands in its own
+// FR-009, FR-021, FR-025, FR-042, FR-044, FR-052, FR-070: each thing has its page, which stands in its own
 // subject; what was left elsewhere stays.
 func TestTheWaysFromOneToAnother(t *testing.T) {
 	t.Parallel()
@@ -125,7 +125,7 @@ func TestEveryRefOpensAPage(t *testing.T) {
 	}
 }
 
-// FR-047, FR-060: a recipe's coffee and water and a measured value go into their experiments and
+// FR-047, FR-076: a recipe's coffee and water and a measured value go into their experiments and
 // are kept there; what an experiment cannot be set to changes nothing.
 func TestIntoTheLaboratory(t *testing.T) {
 	t.Parallel()

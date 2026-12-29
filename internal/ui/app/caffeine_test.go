@@ -99,7 +99,7 @@ func TestFromTheStudiesToAValue(t *testing.T) {
 	r.Sees("laboratory")
 }
 
-// FR-057, FR-060: a bar of many is marked by a tap or by the arrows, sorted by a button; a value goes into the
+// FR-057, FR-076: a bar of many is marked by a tap or by the arrows, sorted by a button; a value goes into the
 // laboratory.
 func TestAmongManyBars(t *testing.T) {
 	t.Parallel()

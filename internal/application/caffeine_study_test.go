@@ -278,7 +278,7 @@ func TestFromValueToValue(t *testing.T) {
 	same(t, "with it marked", d.TheStudy().Chosen, len(bars)-1)
 }
 
-// FR-060: a value of a volume goes into the laboratory's first cup; one of another basis has no such button.
+// FR-076: a value of a volume goes into the laboratory's first cup; one of another basis has no such button.
 func TestAValueIntoTheLaboratory(t *testing.T) {
 	t.Parallel()
 	d := opened()

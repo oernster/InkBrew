@@ -190,7 +190,7 @@ func TestThePageOfARecipe(t *testing.T) {
 	same(t, "no brewer is held of one", page("infusion-15-250").Photograph+strings.Join(d.TheRecipe().Ways, ""), "")
 }
 
-// FR-047, NFR-DATA-001: every recipe has something of its source unchanged and leads on; one with both
+// FR-011, FR-047: every recipe has something of its source unchanged and leads on; one with both
 // amounts within the limits goes into the laboratory and no other does.
 func TestEveryRecipe(t *testing.T) {
 	t.Parallel()

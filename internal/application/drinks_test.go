@@ -215,7 +215,7 @@ func TestTheWaysOfADrink(t *testing.T) {
 	same(t, "it is shown", d.Page().Brewing.Recipe, d.Wares.One("raf").Recipes[0])
 }
 
-// FR-012, FR-013, FR-008: the arrows go round the drinks of a subject; a drink has its article, its notes and
+// FR-006, FR-012, FR-016: the arrows go round the drinks of a subject; a drink has its article, its notes and
 // its bookmark.
 func TestFromDrinkToDrink(t *testing.T) {
 	t.Parallel()

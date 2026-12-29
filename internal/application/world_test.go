@@ -202,7 +202,7 @@ func TestNothingIsAddedUp(t *testing.T) {
 	same(t, "and it is no row", seen["World"], "")
 }
 
-// FR-003, FR-004, FR-008, FR-016: what a page of the countries is called, where its figures are
+// FR-003, FR-004, FR-006, FR-016: what a page of the countries is called, where its figures are
 // from, what its notes are kept under and what lies before and after it.
 func TestWhatThePagesOfTheWorldAreCalled(t *testing.T) {
 	t.Parallel()
